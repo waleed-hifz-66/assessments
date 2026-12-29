@@ -101,10 +101,10 @@ main{max-width:640px;margin:0 auto;padding:16px 14px 28px}
 .fblock{display:grid;gap:7px}
 .dlbtn{
   display:flex;align-items:center;justify-content:center;gap:8px;
-  min-height:46px;padding:9px 12px;border-radius:13px;
-  border:1.5px solid #9ec9c3;background:#f7fcfb;
-  color:var(--brand-dark);text-decoration:none;
-  font-size:16px;font-weight:600;
+  min-height:44px;padding:8px 12px;border-radius:13px;
+  border:1.5px dashed #a9c9c5;background:#fff;
+  color:#3c5f5b;text-decoration:none;
+  font-size:15px;font-weight:500;
 }
 .dlbtn:active{background:#e6f2f0}
 .dlbtn svg{flex:0 0 auto}
@@ -115,7 +115,7 @@ main{max-width:640px;margin:0 auto;padding:16px 14px 28px}
   border:1px solid transparent;
 }
 .btn.q{background:var(--brand);color:#fff}
-.btn.a{background:#fff;color:var(--brand-dark);border-color:#bcd9d5}
+.btn.a{background:#dcefea;color:#0b5a54;border-color:transparent}
 .btn:active{filter:brightness(.96)}
 .btn.b{background:#0b5a54;color:#fff;font-size:15px}
 .btn.pending{
