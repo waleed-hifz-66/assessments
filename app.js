@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var BUILD = '2026-12-29 15:19';
+  var BUILD = '2026-12-29 15:22';
   var MANIFEST_URL = './content.json';
   var EMOJI = {
     arabic: '📖', english: '🔤', maths: '➗', science: '🔬',
@@ -80,8 +80,9 @@
       b.className = 'kid' + (i % 2 ? ' k2' : '');
       b.type = 'button';
       b.setAttribute('data-child', child.id);
+      var KID_ICO = { prep1: '📘', prim3: '🎒', sec1: '🎓' };
       b.innerHTML =
-        '<span class="ico">' + (i % 2 ? '🎒' : '📘') + '</span>' +
+        '<span class="ico">' + (KID_ICO[child.id] || '📗') + '</span>' +
         '<span class="txt">' +
           '<span class="name"></span>' +
           '<span class="kidname"></span>' +
@@ -252,8 +253,10 @@
       lab.textContent = w.label;
       row.appendChild(lab);
 
-      var acts = document.createElement('div');
-      acts.className = 'wkacts';
+      var openRow = document.createElement('div');
+      openRow.className = 'wkacts';
+      var dlRow = document.createElement('div');
+      dlRow.className = 'wkdls';
       [['q', 'أسئلة'], ['a', 'إجابات']].forEach(function (pair) {
         var kind = pair[0], txt = pair[1];
         if (!w[kind]) return;
@@ -263,17 +266,21 @@
         open.target = '_blank';
         open.rel = 'noopener';
         open.textContent = txt;
-        acts.appendChild(open);
+        openRow.appendChild(open);
 
         var dl = document.createElement('a');
         dl.className = 'wkdl';
         dl.href = w[kind].file;
         dl.setAttribute('download', dlName(child, s, kind).replace('.pdf', '-w' + ('0' + w.n).slice(-2) + '.pdf'));
-        dl.textContent = '⬇';
+        dl.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">' +
+          '<path d="M12 3v11m0 0l-4-4m4 4l4-4M5 19h14" fill="none" stroke="currentColor" ' +
+          'stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span>';
+        dl.querySelector('span').textContent = 'تنزيل ' + txt;
         dl.setAttribute('aria-label', 'تنزيل ' + txt + ' ' + w.label);
-        acts.appendChild(dl);
+        dlRow.appendChild(dl);
       });
-      row.appendChild(acts);
+      row.appendChild(openRow);
+      row.appendChild(dlRow);
       wrap.appendChild(row);
     });
     return wrap;
