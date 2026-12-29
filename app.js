@@ -2,6 +2,7 @@
 (function () {
   'use strict';
 
+  var BUILD = '2026-12-29 14:46';
   var MANIFEST_URL = './content.json';
   var EMOJI = {
     arabic: '📖', english: '🔤', maths: '➗', science: '🔬',
@@ -28,6 +29,7 @@
     removePhoto: document.getElementById('remove-photo'),
     resume: document.getElementById('resume'),
     install: document.getElementById('install'),
+    build: document.getElementById('build'),
     toast: document.getElementById('toast'),
     offline: document.getElementById('offline')
   };
@@ -480,9 +482,14 @@
   /* ---------- service worker ---------- */
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('./sw.js').catch(function () {});
+      navigator.serviceWorker.register('./sw.js').then(function (reg) {
+        // كل فتحة تسأل: فيه نسخة جديدة؟ عشان التحديث يوصل بسرعة
+        if (reg && reg.update) reg.update().catch(function () {});
+      }).catch(function () {});
     });
   }
+
+  if (el.build) el.build.textContent = 'نسخة ' + BUILD;
 
   netState();
   el.kids.innerHTML = '<p class="foot">بيحمّل…</p>';
