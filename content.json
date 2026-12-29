@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29T12:25Z",
+ "version": "2026-12-29T12:26Z",
  "term": "الترم الأول ٢٠٢٦/٢٠٢٧",
  "children": [
   {
@@ -42,6 +42,11 @@
       "file": "prep1/maths-q.pdf",
       "pages": 33,
       "mb": 3.4
+     },
+     "a": {
+      "file": "prep1/maths-a.pdf",
+      "pages": 52,
+      "mb": 1.9
      }
     },
     {
