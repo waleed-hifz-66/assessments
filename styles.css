@@ -172,6 +172,12 @@ main{max-width:640px;margin:0 auto;padding:16px 14px 28px}
 .wk summary::after{content:' ▾';color:#9db4b1}
 .wk[open] summary::after{content:' ▴'}
 .wkrow{padding:8px 0;border-bottom:1px dashed #e6eeed}
+.wkn{
+  margin:8px 0 2px;padding:8px 10px;border:1px dashed #cfe0dd;border-radius:10px;
+  background:#f7fbfa;color:#5b7472;font-size:13px;line-height:1.55;
+}
+.wkrow.wkone .wkacts{grid-template-columns:1fr 44px}
+
 .wkrow:last-child{border-bottom:0}
 .wklab{font-size:14px;color:var(--ink-soft);margin-bottom:6px}
 .wkacts{display:grid;grid-template-columns:1fr 44px 1fr 44px;gap:6px}

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29T13:11Z",
+ "version": "2026-12-29T13:16Z",
  "term": "الترم الأول ٢٠٢٦/٢٠٢٧",
  "children": [
   {
@@ -52,6 +52,10 @@
       {
        "n": 1,
        "label": "الأسبوع الأول",
+       "a": {
+        "file": "prep1/maths/w01-a.pdf",
+        "pages": 3
+       },
        "q": {
         "file": "prep1/maths/w01-q.pdf",
         "pages": 2
@@ -60,6 +64,10 @@
       {
        "n": 2,
        "label": "الأسبوع الثاني",
+       "a": {
+        "file": "prep1/maths/w02-a.pdf",
+        "pages": 3
+       },
        "q": {
         "file": "prep1/maths/w02-q.pdf",
         "pages": 2
@@ -68,6 +76,10 @@
       {
        "n": 3,
        "label": "الأسبوع الثالث",
+       "a": {
+        "file": "prep1/maths/w03-a.pdf",
+        "pages": 3
+       },
        "q": {
         "file": "prep1/maths/w03-q.pdf",
         "pages": 2
@@ -76,6 +88,10 @@
       {
        "n": 4,
        "label": "الأسبوع الرابع",
+       "a": {
+        "file": "prep1/maths/w04-a.pdf",
+        "pages": 3
+       },
        "q": {
         "file": "prep1/maths/w04-q.pdf",
         "pages": 2
@@ -84,6 +100,10 @@
       {
        "n": 5,
        "label": "الأسبوع الخامس",
+       "a": {
+        "file": "prep1/maths/w05-a.pdf",
+        "pages": 3
+       },
        "q": {
         "file": "prep1/maths/w05-q.pdf",
         "pages": 2
@@ -92,6 +112,10 @@
       {
        "n": 6,
        "label": "الأسبوع السادس",
+       "a": {
+        "file": "prep1/maths/w06-a.pdf",
+        "pages": 3
+       },
        "q": {
         "file": "prep1/maths/w06-q.pdf",
         "pages": 2
@@ -100,6 +124,10 @@
       {
        "n": 7,
        "label": "الأسبوع السابع",
+       "a": {
+        "file": "prep1/maths/w07-a.pdf",
+        "pages": 3
+       },
        "q": {
         "file": "prep1/maths/w07-q.pdf",
         "pages": 3
@@ -108,6 +136,10 @@
       {
        "n": 8,
        "label": "الأسبوع الثامن",
+       "a": {
+        "file": "prep1/maths/w08-a.pdf",
+        "pages": 3
+       },
        "q": {
         "file": "prep1/maths/w08-q.pdf",
         "pages": 3
@@ -116,6 +148,10 @@
       {
        "n": 9,
        "label": "الأسبوع التاسع",
+       "a": {
+        "file": "prep1/maths/w09-a.pdf",
+        "pages": 5
+       },
        "q": {
         "file": "prep1/maths/w09-q.pdf",
         "pages": 2
@@ -124,6 +160,10 @@
       {
        "n": 10,
        "label": "الأسبوع العاشر",
+       "a": {
+        "file": "prep1/maths/w10-a.pdf",
+        "pages": 4
+       },
        "q": {
         "file": "prep1/maths/w10-q.pdf",
         "pages": 3
@@ -132,6 +172,10 @@
       {
        "n": 11,
        "label": "الأسبوع الحادي عشر",
+       "a": {
+        "file": "prep1/maths/w11-a.pdf",
+        "pages": 4
+       },
        "q": {
         "file": "prep1/maths/w11-q.pdf",
         "pages": 2
@@ -140,6 +184,10 @@
       {
        "n": 12,
        "label": "الأسبوع الثاني عشر",
+       "a": {
+        "file": "prep1/maths/w12-a.pdf",
+        "pages": 3
+       },
        "q": {
         "file": "prep1/maths/w12-q.pdf",
         "pages": 8
@@ -159,7 +207,81 @@
       "file": "prep1/science-a.pdf",
       "pages": 46,
       "mb": 4.0
-     }
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "a": {
+        "file": "prep1/science/w01-a.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "a": {
+        "file": "prep1/science/w02-a.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "a": {
+        "file": "prep1/science/w03-a.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "a": {
+        "file": "prep1/science/w04-a.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "a": {
+        "file": "prep1/science/w05-a.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "a": {
+        "file": "prep1/science/w06-a.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "a": {
+        "file": "prep1/science/w07-a.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "a": {
+        "file": "prep1/science/w08-a.pdf",
+        "pages": 7
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "a": {
+        "file": "prep1/science/w09-a.pdf",
+        "pages": 5
+       }
+      }
+     ]
     },
     {
      "id": "social",
@@ -173,7 +295,121 @@
       "file": "prep1/social-a.pdf",
       "pages": 43,
       "mb": 3.0
-     }
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "a": {
+        "file": "prep1/social/w01-a.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "a": {
+        "file": "prep1/social/w02-a.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "a": {
+        "file": "prep1/social/w03-a.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "a": {
+        "file": "prep1/social/w04-a.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "a": {
+        "file": "prep1/social/w05-a.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "a": {
+        "file": "prep1/social/w06-a.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "a": {
+        "file": "prep1/social/w07-a.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "a": {
+        "file": "prep1/social/w08-a.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "a": {
+        "file": "prep1/social/w09-a.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "a": {
+        "file": "prep1/social/w10-a.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "a": {
+        "file": "prep1/social/w11-a.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 12,
+       "label": "الأسبوع الثاني عشر",
+       "a": {
+        "file": "prep1/social/w12-a.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 13,
+       "label": "الأسبوع الثالث عشر",
+       "a": {
+        "file": "prep1/social/w13-a.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 14,
+       "label": "الأسبوع الرابع عشر",
+       "a": {
+        "file": "prep1/social/w14-a.pdf",
+        "pages": 2
+       }
+      }
+     ]
     },
     {
      "id": "religion",
@@ -187,7 +423,189 @@
       "file": "prep1/religion-a.pdf",
       "pages": 15,
       "mb": 1.2
-     }
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "a": {
+        "file": "prep1/religion/w01-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w01-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "a": {
+        "file": "prep1/religion/w02-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w02-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "a": {
+        "file": "prep1/religion/w03-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w03-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "a": {
+        "file": "prep1/religion/w04-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w04-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "a": {
+        "file": "prep1/religion/w05-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w05-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "a": {
+        "file": "prep1/religion/w06-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w06-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "a": {
+        "file": "prep1/religion/w07-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w07-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "a": {
+        "file": "prep1/religion/w08-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w08-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "a": {
+        "file": "prep1/religion/w09-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w09-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "a": {
+        "file": "prep1/religion/w10-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w10-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "a": {
+        "file": "prep1/religion/w11-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w11-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 12,
+       "label": "الأسبوع الثاني عشر",
+       "a": {
+        "file": "prep1/religion/w12-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w12-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 13,
+       "label": "الأسبوع الثالث عشر",
+       "a": {
+        "file": "prep1/religion/w13-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w13-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 14,
+       "label": "الأسبوع الرابع عشر",
+       "a": {
+        "file": "prep1/religion/w14-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w14-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 15,
+       "label": "الأسبوع الخامس عشر",
+       "a": {
+        "file": "prep1/religion/w15-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prep1/religion/w15-q.pdf",
+        "pages": 2
+       }
+      }
+     ]
     },
     {
      "id": "ict",
@@ -201,7 +619,165 @@
       "file": "prep1/ict-a.pdf",
       "pages": 38,
       "mb": 3.4
-     }
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "a": {
+        "file": "prep1/ict/w01-a.pdf",
+        "pages": 2
+       },
+       "q": {
+        "file": "prep1/ict/w01-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "a": {
+        "file": "prep1/ict/w02-a.pdf",
+        "pages": 2
+       },
+       "q": {
+        "file": "prep1/ict/w02-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "a": {
+        "file": "prep1/ict/w03-a.pdf",
+        "pages": 3
+       },
+       "q": {
+        "file": "prep1/ict/w03-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "a": {
+        "file": "prep1/ict/w04-a.pdf",
+        "pages": 3
+       },
+       "q": {
+        "file": "prep1/ict/w04-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "a": {
+        "file": "prep1/ict/w05-a.pdf",
+        "pages": 3
+       },
+       "q": {
+        "file": "prep1/ict/w05-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "a": {
+        "file": "prep1/ict/w06-a.pdf",
+        "pages": 3
+       },
+       "q": {
+        "file": "prep1/ict/w06-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "a": {
+        "file": "prep1/ict/w07-a.pdf",
+        "pages": 3
+       },
+       "q": {
+        "file": "prep1/ict/w07-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "a": {
+        "file": "prep1/ict/w08-a.pdf",
+        "pages": 3
+       },
+       "q": {
+        "file": "prep1/ict/w08-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "a": {
+        "file": "prep1/ict/w09-a.pdf",
+        "pages": 3
+       },
+       "q": {
+        "file": "prep1/ict/w09-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "a": {
+        "file": "prep1/ict/w10-a.pdf",
+        "pages": 3
+       },
+       "q": {
+        "file": "prep1/ict/w10-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "a": {
+        "file": "prep1/ict/w11-a.pdf",
+        "pages": 3
+       },
+       "q": {
+        "file": "prep1/ict/w11-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 14,
+       "label": "الأسبوع الرابع عشر",
+       "a": {
+        "file": "prep1/ict/w14-a.pdf",
+        "pages": 3
+       },
+       "q": {
+        "file": "prep1/ict/w14-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 15,
+       "label": "الأسبوع الخامس عشر",
+       "a": {
+        "file": "prep1/ict/w15-a.pdf",
+        "pages": 3
+       },
+       "q": {
+        "file": "prep1/ict/w15-q.pdf",
+        "pages": 3
+       }
+      }
+     ]
     }
    ]
   },

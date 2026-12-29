@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var BUILD = '2026-12-29 15:11';
+  var BUILD = '2026-12-29 15:16';
   var MANIFEST_URL = './content.json';
   var EMOJI = {
     arabic: '📖', english: '🔤', maths: '➗', science: '🔬',
@@ -215,9 +215,28 @@
     sum.textContent = 'الأسبوع لوحده (' + ar(s.weeks.length) + ' أسابيع)';
     wrap.appendChild(sum);
 
+    /* which halves are split for every week, and which are missing somewhere */
+    var all = { q: true, a: true };
+    var any = { q: false, a: false };
+    s.weeks.forEach(function (w) {
+      ['q', 'a'].forEach(function (k) {
+        if (w[k]) any[k] = true; else all[k] = false;
+      });
+    });
+    [['q', 'الأسئلة'], ['a', 'الإجابات']].forEach(function (pair) {
+      var k = pair[0], name = pair[1];
+      if (all[k]) return;
+      var note = document.createElement('div');
+      note.className = 'wkn';
+      note.textContent = any[k]
+        ? name + ' مش متقسمة أسبوع بأسبوع في كل الأسابيع — زرار «' + name + '» فوق بيجيب المادة كاملة.'
+        : name + ' مش متقسمة أسبوع بأسبوع — زرار «' + name + '» فوق بيجيب المادة كاملة.';
+      wrap.appendChild(note);
+    });
+
     s.weeks.forEach(function (w) {
       var row = document.createElement('div');
-      row.className = 'wkrow';
+      row.className = 'wkrow' + (w.q && w.a ? '' : ' wkone');
       var lab = document.createElement('div');
       lab.className = 'wklab';
       lab.textContent = w.label;
