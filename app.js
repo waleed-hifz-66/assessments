@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var BUILD = '2026-12-29 15:22';
+  var BUILD = '2026-12-29 15:35';
   var MANIFEST_URL = './content.json';
   var EMOJI = {
     arabic: '📖', english: '🔤', maths: '➗', science: '🔬',
@@ -141,21 +141,30 @@
 
       var btns = document.createElement('div');
       btns.className = 'files';
+      var hasWeeks = s.weeks && s.weeks.length;
       if (s.soon) {
         card.className = 'subject soon';
         var chip = document.createElement('span');
         chip.className = 'soonchip';
         chip.textContent = 'قريبًا';
         btns.appendChild(chip);
-      } else if (s.b) {
-        btns.appendChild(fileRow(child, s, 'b'));
+        card.appendChild(btns);
+      } else if (hasWeeks) {
+        /* الأسابيع هي الشاشة الأساسية، والمادة الكاملة زرار صغير تحت */
+        card.appendChild(weekRows(child, s));
+        card.appendChild(wholeBar(child, s));
       } else {
-        btns.appendChild(fileRow(child, s, 'q'));
-        btns.appendChild(fileRow(child, s, 'a'));
-      }
-      card.appendChild(btns);
-      if (s.weeks && s.weeks.length) {
-        card.appendChild(weekList(child, s));
+        if (s.b) {
+          btns.appendChild(fileRow(child, s, 'b'));
+        } else {
+          btns.appendChild(fileRow(child, s, 'q'));
+          btns.appendChild(fileRow(child, s, 'a'));
+        }
+        card.appendChild(btns);
+        var plain = document.createElement('p');
+        plain.className = 'wkplain';
+        plain.textContent = 'الأسابيع مش متقسمة للمادة دي لسه — نزّل المادة كاملة من فوق، وكل أسبوع هيبقى لوحده هنا أول ما ينزل.';
+        card.appendChild(plain);
       }
 
       el.subjectsList.appendChild(card);
@@ -215,12 +224,45 @@
     return block;
   }
 
-  function weekList(child, s) {
-    var wrap = document.createElement('details');
+  function wholeBar(child, s) {
+    var box = document.createElement('div');
+    box.className = 'whole';
+    var lab = document.createElement('div');
+    lab.className = 'wholelab';
+    lab.textContent = 'المادة كاملة (' + ar(s.weeks.length) + ' أسابيع)';
+    box.appendChild(lab);
+
+    var row = document.createElement('div');
+    row.className = 'wholerow';
+    var kinds = s.b ? ['b'] : ['q', 'a'];
+    kinds.forEach(function (k) {
+      var f = s[k];
+      if (!f) return;
+      var open = document.createElement('a');
+      open.className = 'wbtn';
+      open.href = f.file;
+      open.target = '_blank';
+      open.rel = 'noopener';
+      open.textContent = k === 'b' ? 'الكتاب كامل' : whichLabel(k);
+      row.appendChild(open);
+
+      var dl = document.createElement('a');
+      dl.className = 'wdl';
+      dl.href = f.file;
+      dl.setAttribute('download', dlName(child, s, k));
+      dl.innerHTML = '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true">' +
+        '<path d="M12 3v11m0 0l-4-4m4 4l4-4M5 19h14" fill="none" stroke="currentColor" ' +
+        'stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span>';
+      dl.querySelector('span').textContent = 'تنزيل ' + (k === 'b' ? 'الكتاب' : whichLabel(k));
+      row.appendChild(dl);
+    });
+    box.appendChild(row);
+    return box;
+  }
+
+  function weekRows(child, s) {
+    var wrap = document.createElement('div');
     wrap.className = 'wk';
-    var sum = document.createElement('summary');
-    sum.textContent = 'الأسبوع لوحده (' + ar(s.weeks.length) + ' أسابيع)';
-    wrap.appendChild(sum);
 
     /* which halves are split for every week, and which are missing somewhere */
     var all = { q: true, a: true };
