@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var BUILD = '2026-12-29 15:09';
+  var BUILD = '2026-12-29 15:10';
   var MANIFEST_URL = './content.json';
   var EMOJI = {
     arabic: '📖', english: '🔤', maths: '➗', science: '🔬',
@@ -30,6 +30,7 @@
     resume: document.getElementById('resume'),
     install: document.getElementById('install'),
     build: document.getElementById('build'),
+    gradeLine: document.getElementById('grade-line'),
     toast: document.getElementById('toast'),
     offline: document.getElementById('offline')
   };
@@ -79,10 +80,13 @@
         '<span class="ico">' + (i % 2 ? '🎒' : '📘') + '</span>' +
         '<span class="txt">' +
           '<span class="name"></span>' +
+          '<span class="kidname"></span>' +
           '<span class="meta"></span>' +
         '</span>' +
         '<span class="arrow">‹</span>';
       b.querySelector('.name').textContent = child.label;
+      var kn = b.querySelector('.kidname');
+      if (kn) kn.textContent = child.personal || '';
       b.querySelector('.meta').textContent =
         ar(child.subjects.length) + ' مواد · ' + ar(countFiles(child)) + ' ملف';
       b.addEventListener('click', function () { go(child.id); });
@@ -111,7 +115,8 @@
     var child = childById(childId);
     if (!child) { go(null); return; }
     currentChild = childId;
-    el.childTitle.textContent = child.label;
+    el.childTitle.textContent = child.personal || child.label;
+    if (el.gradeLine) el.gradeLine.textContent = child.grade || child.label;
     paintAvatar(childId);
     el.subjectsList.innerHTML = '';
 

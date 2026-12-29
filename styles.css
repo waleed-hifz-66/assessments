@@ -51,7 +51,8 @@ main{max-width:640px;margin:0 auto;padding:16px 14px 28px}
 }
 .kid .txt{flex:1 1 auto;min-width:0}
 .kid .name{display:block;font-weight:700;font-size:19px}
-.kid .meta{display:block;color:var(--ink-soft);font-size:13.5px;margin-top:2px}
+.kid .kidname{display:block;font-size:15px;font-weight:600;color:#0b5a54;margin-top:1px}
+.kid .meta{display:block;color:var(--ink-soft);font-size:13px;margin-top:2px}
 .kid .arrow{color:#b8c6c4;font-size:20px}
 .kid.k2 .ico{background:var(--accent-soft)}
 .kid.k2 .name{color:#7c3f08}
@@ -70,7 +71,8 @@ main{max-width:640px;margin:0 auto;padding:16px 14px 28px}
   position:relative;display:flex;flex-direction:column;align-items:center;
   gap:8px;margin:0 0 18px;padding-top:2px;
 }
-.profile h2{margin:0;font-size:21px;text-align:center}
+.profile h2{margin:0;font-size:22px;font-weight:700;text-align:center}
+.grade-line{margin:2px 0 0;font-size:13.5px;color:var(--ink-soft);text-align:center}
 .avatar{
   width:120px;height:120px;border-radius:50%;
   border:3px solid #cfe0dd;background:#eef4f3 center/cover no-repeat;
