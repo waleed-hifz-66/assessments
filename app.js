@@ -205,27 +205,60 @@
     show(location.hash.replace('#', '') || null);
   }
 
-  function loadData() {
-    return fetch(MANIFEST_URL + '?t=' + Date.now(), { cache: 'no-store' })
-      .then(function (r) {
+  function apply(j) {
+    var prev = localStorage.getItem('cv');
+    if (prev && prev !== j.version) toast('المحتوى اتحدّث ✅');
+    try { localStorage.setItem('cv', j.version); } catch (e) {}
+    data = j;
+    paint();
+  }
+
+  function fetchManifest() {
+    return new Promise(function (resolve, reject) {
+      var ctrl = window.AbortController ? new AbortController() : null;
+      var done = false;
+      var timer = setTimeout(function () {
+        if (done) return;
+        done = true;
+        if (ctrl) { try { ctrl.abort(); } catch (e) {} }
+        reject(new Error('timeout'));
+      }, 8000);
+      fetch(MANIFEST_URL + '?t=' + Date.now(), {
+        cache: 'no-store',
+        signal: ctrl ? ctrl.signal : undefined
+      }).then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return r.json();
-      })
-      .then(function (j) {
-        var prev = localStorage.getItem('cv');
-        if (prev && prev !== j.version) toast('المحتوى اتحدّث ✅');
-        try { localStorage.setItem('cv', j.version); } catch (e) {}
-        data = j;
-        paint();
-      })
+      }).then(function (j) {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        resolve(j);
+      }, function (e) {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        reject(e);
+      });
+    });
+  }
+
+  function loadData(attempt) {
+    attempt = attempt || 1;
+    return fetchManifest()
+      .then(apply)
       .catch(function () {
         return caches.match(MANIFEST_URL).then(function (c) {
-          if (!c) throw new Error('no data');
-          return c.json().then(function (j) { data = j; paint(); });
+          if (!c) throw new Error('no cache');
+          return c.json().then(apply);
         });
       })
       .catch(function () {
-        el.kids.innerHTML = '<p class="foot">محتاج نت أول مرة عشان التطبيق يفتح.</p>';
+        if (attempt < 3) {
+          return new Promise(function (r) { setTimeout(r, 1500); })
+            .then(function () { return loadData(attempt + 1); });
+        }
+        el.kids.innerHTML = '<p class="foot">مش عارف يجيب المحتوى دلوقتي. اتأكد من النت واقفل التطبيق وافتحه تاني.</p>';
       });
   }
 
@@ -244,5 +277,6 @@
   }
 
   netState();
+  el.kids.innerHTML = '<p class="foot">بيحمّل…</p>';
   loadData();
 })();

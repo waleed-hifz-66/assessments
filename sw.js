@@ -3,7 +3,7 @@
    - PDFs: cache first, then network (download once, read offline after)
    - shell: cache first with background refresh
 */
-var SHELL = 'assess-shell-v1';
+var SHELL = 'assess-shell-v2';
 var PDFS = 'assess-pdfs-v1';
 var SHELL_FILES = [
   './',
