@@ -234,9 +234,13 @@
       if (all[k]) return;
       var note = document.createElement('div');
       note.className = 'wkn';
-      note.textContent = any[k]
-        ? name + ' مش متقسمة أسبوع بأسبوع في كل الأسابيع — زرار «' + name + '» فوق بيجيب المادة كاملة.'
-        : name + ' مش متقسمة أسبوع بأسبوع — زرار «' + name + '» فوق بيجيب المادة كاملة.';
+      if (!any[k] && !s[k]) {
+        note.textContent = name + ' لسه بتنزل — هتظهر هنا لوحدها أول ما تخلص.';
+      } else if (any[k]) {
+        note.textContent = name + ' مش متقسمة أسبوع بأسبوع في كل الأسابيع — زرار «' + name + '» فوق بيجيب المادة كاملة.';
+      } else {
+        note.textContent = name + ' مش متقسمة أسبوع بأسبوع — زرار «' + name + '» فوق بيجيب المادة كاملة.';
+      }
       wrap.appendChild(note);
     });
 

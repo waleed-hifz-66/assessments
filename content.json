@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29T13:18Z",
+ "version": "2026-12-29T13:19Z",
  "term": "الترم الأول ٢٠٢٦/٢٠٢٧",
  "children": [
   {
@@ -1217,7 +1217,133 @@
     {
      "id": "arabic",
      "label": "اللغة العربية",
-     "soon": true
+     "q": {
+      "file": "sec1/arabic-q.pdf",
+      "pages": 99,
+      "mb": 10.9
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "q": {
+        "file": "sec1/arabic/w01-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "q": {
+        "file": "sec1/arabic/w02-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "q": {
+        "file": "sec1/arabic/w03-q.pdf",
+        "pages": 7
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "q": {
+        "file": "sec1/arabic/w04-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "q": {
+        "file": "sec1/arabic/w05-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "q": {
+        "file": "sec1/arabic/w06-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "q": {
+        "file": "sec1/arabic/w07-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "q": {
+        "file": "sec1/arabic/w08-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "q": {
+        "file": "sec1/arabic/w09-q.pdf",
+        "pages": 7
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "q": {
+        "file": "sec1/arabic/w10-q.pdf",
+        "pages": 5
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "q": {
+        "file": "sec1/arabic/w11-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 12,
+       "label": "الأسبوع الثاني عشر",
+       "q": {
+        "file": "sec1/arabic/w12-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 13,
+       "label": "الأسبوع الثالث عشر",
+       "q": {
+        "file": "sec1/arabic/w13-q.pdf",
+        "pages": 5
+       }
+      },
+      {
+       "n": 14,
+       "label": "الأسبوع الرابع عشر",
+       "q": {
+        "file": "sec1/arabic/w14-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 15,
+       "label": "الأسبوع الخامس عشر",
+       "q": {
+        "file": "sec1/arabic/w15-q.pdf",
+        "pages": 9
+       }
+      }
+     ]
     },
     {
      "id": "english",
@@ -1358,32 +1484,903 @@
     {
      "id": "french",
      "label": "اللغة الفرنسية",
-     "soon": true
+     "q": {
+      "file": "sec1/french-q.pdf",
+      "pages": 60,
+      "mb": 11.4
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "q": {
+        "file": "sec1/french/w01-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "q": {
+        "file": "sec1/french/w02-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "q": {
+        "file": "sec1/french/w03-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "q": {
+        "file": "sec1/french/w04-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "q": {
+        "file": "sec1/french/w05-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "q": {
+        "file": "sec1/french/w06-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "q": {
+        "file": "sec1/french/w07-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "q": {
+        "file": "sec1/french/w08-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "q": {
+        "file": "sec1/french/w09-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "q": {
+        "file": "sec1/french/w10-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "q": {
+        "file": "sec1/french/w11-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 12,
+       "label": "الأسبوع الثاني عشر",
+       "q": {
+        "file": "sec1/french/w12-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 13,
+       "label": "الأسبوع الثالث عشر",
+       "q": {
+        "file": "sec1/french/w13-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 14,
+       "label": "الأسبوع الرابع عشر",
+       "q": {
+        "file": "sec1/french/w14-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 15,
+       "label": "الأسبوع الخامس عشر",
+       "q": {
+        "file": "sec1/french/w15-q.pdf",
+        "pages": 4
+       }
+      }
+     ]
     },
     {
      "id": "maths",
      "label": "الرياضيات",
-     "soon": true
+     "q": {
+      "file": "sec1/maths-q.pdf",
+      "pages": 128,
+      "mb": 7.5
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "q": {
+        "file": "sec1/maths/w01-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "q": {
+        "file": "sec1/maths/w02-q.pdf",
+        "pages": 9
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "q": {
+        "file": "sec1/maths/w03-q.pdf",
+        "pages": 9
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "q": {
+        "file": "sec1/maths/w04-q.pdf",
+        "pages": 10
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "q": {
+        "file": "sec1/maths/w05-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "q": {
+        "file": "sec1/maths/w06-q.pdf",
+        "pages": 5
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "q": {
+        "file": "sec1/maths/w07-q.pdf",
+        "pages": 7
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "q": {
+        "file": "sec1/maths/w08-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "q": {
+        "file": "sec1/maths/w09-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "q": {
+        "file": "sec1/maths/w10-q.pdf",
+        "pages": 10
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "q": {
+        "file": "sec1/maths/w11-q.pdf",
+        "pages": 10
+       }
+      },
+      {
+       "n": 12,
+       "label": "الأسبوع الثاني عشر",
+       "q": {
+        "file": "sec1/maths/w12-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 13,
+       "label": "الأسبوع الثالث عشر",
+       "q": {
+        "file": "sec1/maths/w13-q.pdf",
+        "pages": 10
+       }
+      },
+      {
+       "n": 14,
+       "label": "الأسبوع الرابع عشر",
+       "q": {
+        "file": "sec1/maths/w14-q.pdf",
+        "pages": 9
+       }
+      },
+      {
+       "n": 15,
+       "label": "الأسبوع الخامس عشر",
+       "q": {
+        "file": "sec1/maths/w15-q.pdf",
+        "pages": 11
+       }
+      }
+     ]
     },
     {
      "id": "science",
-     "label": "العلوم",
-     "soon": true
+     "label": "العلوم المتكاملة",
+     "q": {
+      "file": "sec1/science-q.pdf",
+      "pages": 140,
+      "mb": 8.8
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "q": {
+        "file": "sec1/science/w01-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "q": {
+        "file": "sec1/science/w02-q.pdf",
+        "pages": 11
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "q": {
+        "file": "sec1/science/w03-q.pdf",
+        "pages": 11
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "q": {
+        "file": "sec1/science/w04-q.pdf",
+        "pages": 11
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "q": {
+        "file": "sec1/science/w05-q.pdf",
+        "pages": 11
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "q": {
+        "file": "sec1/science/w06-q.pdf",
+        "pages": 11
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "q": {
+        "file": "sec1/science/w07-q.pdf",
+        "pages": 11
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "q": {
+        "file": "sec1/science/w08-q.pdf",
+        "pages": 11
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "q": {
+        "file": "sec1/science/w09-q.pdf",
+        "pages": 11
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "q": {
+        "file": "sec1/science/w10-q.pdf",
+        "pages": 11
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "q": {
+        "file": "sec1/science/w11-q.pdf",
+        "pages": 11
+       }
+      },
+      {
+       "n": 12,
+       "label": "الأسبوع الثاني عشر",
+       "q": {
+        "file": "sec1/science/w12-q.pdf",
+        "pages": 11
+       }
+      },
+      {
+       "n": 13,
+       "label": "الأسبوع الثالث عشر",
+       "q": {
+        "file": "sec1/science/w13-q.pdf",
+        "pages": 11
+       }
+      }
+     ]
     },
     {
-     "id": "social",
-     "label": "الدراسات الاجتماعية",
-     "soon": true
+     "id": "history",
+     "label": "التاريخ",
+     "q": {
+      "file": "sec1/history-q.pdf",
+      "pages": 76,
+      "mb": 9.8
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "q": {
+        "file": "sec1/history/w01-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "q": {
+        "file": "sec1/history/w02-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "q": {
+        "file": "sec1/history/w03-q.pdf",
+        "pages": 5
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "q": {
+        "file": "sec1/history/w04-q.pdf",
+        "pages": 5
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "q": {
+        "file": "sec1/history/w05-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "q": {
+        "file": "sec1/history/w06-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "q": {
+        "file": "sec1/history/w07-q.pdf",
+        "pages": 5
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "q": {
+        "file": "sec1/history/w08-q.pdf",
+        "pages": 5
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "q": {
+        "file": "sec1/history/w09-q.pdf",
+        "pages": 5
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "q": {
+        "file": "sec1/history/w10-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "q": {
+        "file": "sec1/history/w11-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 12,
+       "label": "الأسبوع الثاني عشر",
+       "q": {
+        "file": "sec1/history/w12-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 13,
+       "label": "الأسبوع الثالث عشر",
+       "q": {
+        "file": "sec1/history/w13-q.pdf",
+        "pages": 5
+       }
+      },
+      {
+       "n": 14,
+       "label": "الأسبوع الرابع عشر",
+       "q": {
+        "file": "sec1/history/w14-q.pdf",
+        "pages": 5
+       }
+      },
+      {
+       "n": 15,
+       "label": "الأسبوع الخامس عشر",
+       "q": {
+        "file": "sec1/history/w15-q.pdf",
+        "pages": 5
+       }
+      }
+     ]
+    },
+    {
+     "id": "philosophy",
+     "label": "الفلسفة والمنطق",
+     "q": {
+      "file": "sec1/philosophy-q.pdf",
+      "pages": 112,
+      "mb": 18.3
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "q": {
+        "file": "sec1/philosophy/w01-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "q": {
+        "file": "sec1/philosophy/w02-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "q": {
+        "file": "sec1/philosophy/w03-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "q": {
+        "file": "sec1/philosophy/w04-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "q": {
+        "file": "sec1/philosophy/w05-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "q": {
+        "file": "sec1/philosophy/w06-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "q": {
+        "file": "sec1/philosophy/w07-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "q": {
+        "file": "sec1/philosophy/w08-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "q": {
+        "file": "sec1/philosophy/w09-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "q": {
+        "file": "sec1/philosophy/w10-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "q": {
+        "file": "sec1/philosophy/w11-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 12,
+       "label": "الأسبوع الثاني عشر",
+       "q": {
+        "file": "sec1/philosophy/w12-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 13,
+       "label": "الأسبوع الثالث عشر",
+       "q": {
+        "file": "sec1/philosophy/w13-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 14,
+       "label": "الأسبوع الرابع عشر",
+       "q": {
+        "file": "sec1/philosophy/w14-q.pdf",
+        "pages": 8
+       }
+      },
+      {
+       "n": 15,
+       "label": "الأسبوع الخامس عشر",
+       "q": {
+        "file": "sec1/philosophy/w15-q.pdf",
+        "pages": 8
+       }
+      }
+     ]
     },
     {
      "id": "religion",
      "label": "التربية الدينية",
-     "soon": true
+     "q": {
+      "file": "sec1/religion-q.pdf",
+      "pages": 30,
+      "mb": 5.0
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "q": {
+        "file": "sec1/religion/w01-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "q": {
+        "file": "sec1/religion/w02-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "q": {
+        "file": "sec1/religion/w03-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "q": {
+        "file": "sec1/religion/w04-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "q": {
+        "file": "sec1/religion/w05-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "q": {
+        "file": "sec1/religion/w06-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "q": {
+        "file": "sec1/religion/w07-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "q": {
+        "file": "sec1/religion/w08-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "q": {
+        "file": "sec1/religion/w09-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "q": {
+        "file": "sec1/religion/w10-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "q": {
+        "file": "sec1/religion/w11-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 12,
+       "label": "الأسبوع الثاني عشر",
+       "q": {
+        "file": "sec1/religion/w12-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 13,
+       "label": "الأسبوع الثالث عشر",
+       "q": {
+        "file": "sec1/religion/w13-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 14,
+       "label": "الأسبوع الرابع عشر",
+       "q": {
+        "file": "sec1/religion/w14-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 15,
+       "label": "الأسبوع الخامس عشر",
+       "q": {
+        "file": "sec1/religion/w15-q.pdf",
+        "pages": 2
+       }
+      }
+     ]
     },
     {
-     "id": "ict",
-     "label": "الحاسب الآلي",
-     "soon": true
+     "id": "ai",
+     "label": "الذكاء الاصطناعي",
+     "q": {
+      "file": "sec1/ai-q.pdf",
+      "pages": 83,
+      "mb": 6.9
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "q": {
+        "file": "sec1/ai/w01-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "q": {
+        "file": "sec1/ai/w02-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "q": {
+        "file": "sec1/ai/w03-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "q": {
+        "file": "sec1/ai/w04-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "q": {
+        "file": "sec1/ai/w05-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "q": {
+        "file": "sec1/ai/w06-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "q": {
+        "file": "sec1/ai/w07-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "q": {
+        "file": "sec1/ai/w08-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "q": {
+        "file": "sec1/ai/w09-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "q": {
+        "file": "sec1/ai/w10-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "q": {
+        "file": "sec1/ai/w11-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 12,
+       "label": "الأسبوع الثاني عشر",
+       "q": {
+        "file": "sec1/ai/w12-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 13,
+       "label": "الأسبوع الثالث عشر",
+       "q": {
+        "file": "sec1/ai/w13-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 14,
+       "label": "الأسبوع الرابع عشر",
+       "q": {
+        "file": "sec1/ai/w14-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 15,
+       "label": "الأسبوع الخامس عشر",
+       "q": {
+        "file": "sec1/ai/w15-q.pdf",
+        "pages": 4
+       }
+      }
+     ]
     }
    ]
   }
