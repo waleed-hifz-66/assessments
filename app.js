@@ -177,7 +177,10 @@
     dl.setAttribute('download', dlName(child, s, which));
     dl.setAttribute('aria-label', 'تنزيل ' + whichLabel(which));
     dl.title = 'تنزيل';
-    dl.innerHTML = '<span aria-hidden="true">⤓</span>';
+    dl.innerHTML = '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true">' +
+      '<path d="M12 3v11m0 0l-4-4m4 4l4-4M5 19h14" fill="none" stroke="currentColor" ' +
+      'stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+      '<span class="dl-t">تنزيل</span>';
     dl.addEventListener('click', function () {
       saveLast({ child: child.id, subj: s.id, which: which, ts: Date.now() });
     });
