@@ -155,15 +155,15 @@
 
   function fileRow(child, s, which) {
     var f = s[which];
-    var row = document.createElement('div');
-    row.className = 'frow';
+    var block = document.createElement('div');
+    block.className = 'fblock';
 
     if (!f) {
       var d = document.createElement('span');
       d.className = 'btn pending';
       d.textContent = which === 'a' ? 'الإجابات لسه' : 'الأسئلة لسه';
-      row.appendChild(d);
-      return row;
+      block.appendChild(d);
+      return block;
     }
 
     var a = document.createElement('a');
@@ -175,24 +175,24 @@
     a.addEventListener('click', function () {
       saveLast({ child: child.id, subj: s.id, which: which, ts: Date.now() });
     });
-    row.appendChild(a);
+    block.appendChild(a);
 
     var dl = document.createElement('a');
-    dl.className = 'dl';
+    dl.className = 'dlbtn';
     dl.href = f.file;
     dl.setAttribute('download', dlName(child, s, which));
-    dl.setAttribute('aria-label', 'تنزيل ' + whichLabel(which));
-    dl.title = 'تنزيل';
-    dl.innerHTML = '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true">' +
+    dl.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true">' +
       '<path d="M12 3v11m0 0l-4-4m4 4l4-4M5 19h14" fill="none" stroke="currentColor" ' +
       'stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
-      '<span class="dl-t">تنزيل</span>';
+      '<span></span>';
+    dl.querySelector('span').textContent =
+      'تنزيل ' + (which === 'b' ? 'الكتاب' : whichLabel(which));
     dl.addEventListener('click', function () {
       saveLast({ child: child.id, subj: s.id, which: which, ts: Date.now() });
     });
-    row.appendChild(dl);
+    block.appendChild(dl);
 
-    return row;
+    return block;
   }
 
   function openFile(child, s, which) {
