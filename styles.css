@@ -97,6 +97,12 @@ main{max-width:640px;margin:0 auto;padding:16px 14px 28px}
   font-weight:500;font-size:14px;pointer-events:none;
 }
 .foot{margin:20px 4px 0;color:var(--ink-soft);font-size:12.5px;text-align:center;line-height:1.7}
+.install{
+  display:block;width:100%;margin-top:14px;padding:14px 16px;
+  background:#0b5a54;color:#fff;border:0;border-radius:14px;
+  font-family:inherit;font-size:16px;font-weight:600;cursor:pointer;
+  box-shadow:0 6px 16px rgba(11,90,84,.22);
+}
 .offline{
   margin:14px 0 0;padding:10px 12px;border-radius:12px;
   background:#fff4e5;color:#8a4b00;font-size:13.5px;text-align:center;

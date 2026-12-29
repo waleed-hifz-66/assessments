@@ -24,6 +24,7 @@
     subjFoot: document.getElementById('subj-foot'),
     back: document.getElementById('back'),
     resume: document.getElementById('resume'),
+    install: document.getElementById('install'),
     toast: document.getElementById('toast'),
     offline: document.getElementById('offline')
   };
@@ -268,6 +269,30 @@
   }
   window.addEventListener('online', function () { netState(); loadData(); });
   window.addEventListener('offline', netState);
+
+  /* ---------- install ---------- */
+  var deferredPrompt = null;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferredPrompt = e;
+    if (el.install) el.install.hidden = false;
+  });
+  if (el.install) {
+    el.install.addEventListener('click', function () {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      deferredPrompt.userChoice.then(function () {
+        deferredPrompt = null;
+        el.install.hidden = true;
+      });
+    });
+    if (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) {
+      el.install.hidden = true;
+    }
+  }
+  window.addEventListener('appinstalled', function () {
+    if (el.install) el.install.hidden = true;
+  });
 
   /* ---------- service worker ---------- */
   if ('serviceWorker' in navigator) {
