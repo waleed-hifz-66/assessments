@@ -3,8 +3,8 @@
    - PDFs: cache first, then network (download once, read offline after)
    - shell: cache first with background refresh
 */
-var SHELL = 'assess-shell-v3';
-var PDFS = 'assess-pdfs-v1';
+var SHELL = 'assess-shell-v4';
+var PDFS = 'assess-pdfs-v4';
 var SHELL_FILES = [
   './',
   './index.html',
@@ -55,18 +55,20 @@ self.addEventListener('fetch', function (e) {
     return;
   }
 
-  // ملفات PDF: نزّلها مرة، وبعد كده من الكاش
+  // ملفات PDF: من النت الأول (عشان أي تصحيح يظهر)، ومن الكاش لما مفيش نت
   if (/\.pdf$/i.test(url.pathname)) {
     e.respondWith(
-      caches.open(PDFS).then(function (c) {
-        return c.match(req).then(function (hit) {
-          if (hit) return hit;
-          return fetch(req).then(function (r) {
-            if (r && (r.ok || r.type === 'opaque')) c.put(req, r.clone());
-            return r;
-          });
-        });
-      })
+      fetch(req)
+        .then(function (r) {
+          if (r && r.ok) {
+            var copy = r.clone();
+            caches.open(PDFS).then(function (c) { c.put(req, copy); });
+          }
+          return r;
+        })
+        .catch(function () {
+          return caches.open(PDFS).then(function (c) { return c.match(req); });
+        })
     );
     return;
   }

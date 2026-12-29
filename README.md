@@ -38,8 +38,9 @@ time the app is opened, with no reinstall. The installed app's shell updates on 
 
 ## Publishing a revised file
 
-Overwrite the file at the same path and bump nothing else; the app links by path. To be safe against
-service-worker caching, a PDF already downloaded stays in the device cache — replacing it on the site
-does not update a copy the phone already fetched. If a corrected PDF must replace a wrong one, change
-the filename (e.g. `maths-a.pdf` -> `maths-a2.pdf` is not supported by the naming scheme, so instead
-bump the cache name in `sw.js`: `assess-pdfs-v1` -> `assess-pdfs-v2`).
+Overwrite the file at the same path. The service worker fetches PDFs network-first (falling back to
+the cache only when offline), so a corrected file shows up the next time the app opens it. GitHub
+Pages caches assets for about ten minutes, so allow that before the correction reaches the phone.
+
+To add a whole new week as a new subject, drop `<subject>-q.pdf` / `<subject>-a.pdf` in the folder,
+run `mkcontent.py`, commit and push. The app picks it up on the next open, no reinstall.
