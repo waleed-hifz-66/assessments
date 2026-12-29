@@ -123,12 +123,12 @@
       card.appendChild(head);
 
       var btns = document.createElement('div');
-      btns.className = 'btns';
+      btns.className = 'files';
       if (s.b) {
-        btns.appendChild(makeBtn(child, s, 'b'));
+        btns.appendChild(fileRow(child, s, 'b'));
       } else {
-        btns.appendChild(makeBtn(child, s, 'q'));
-        btns.appendChild(makeBtn(child, s, 'a'));
+        btns.appendChild(fileRow(child, s, 'q'));
+        btns.appendChild(fileRow(child, s, 'a'));
       }
       card.appendChild(btns);
 
@@ -142,14 +142,24 @@
       : '';
   }
 
-  function makeBtn(child, s, which) {
+  function dlName(child, s, which) {
+    var kind = which === 'b' ? 'أسئلة-وإجابات' : (which === 'a' ? 'إجابات' : 'أسئلة');
+    return (kind + '-' + s.label + '-' + child.label).replace(/\s+/g, '-') + '.pdf';
+  }
+
+  function fileRow(child, s, which) {
     var f = s[which];
+    var row = document.createElement('div');
+    row.className = 'frow';
+
     if (!f) {
       var d = document.createElement('span');
       d.className = 'btn pending';
       d.textContent = which === 'a' ? 'الإجابات لسه' : 'الأسئلة لسه';
-      return d;
+      row.appendChild(d);
+      return row;
     }
+
     var a = document.createElement('a');
     a.className = 'btn ' + which;
     a.href = f.file;
@@ -159,7 +169,21 @@
     a.addEventListener('click', function () {
       saveLast({ child: child.id, subj: s.id, which: which, ts: Date.now() });
     });
-    return a;
+    row.appendChild(a);
+
+    var dl = document.createElement('a');
+    dl.className = 'dl';
+    dl.href = f.file;
+    dl.setAttribute('download', dlName(child, s, which));
+    dl.setAttribute('aria-label', 'تنزيل ' + whichLabel(which));
+    dl.title = 'تنزيل';
+    dl.innerHTML = '<span aria-hidden="true">⤓</span>';
+    dl.addEventListener('click', function () {
+      saveLast({ child: child.id, subj: s.id, which: which, ts: Date.now() });
+    });
+    row.appendChild(dl);
+
+    return row;
   }
 
   function openFile(child, s, which) {
