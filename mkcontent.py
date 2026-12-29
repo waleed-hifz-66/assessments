@@ -6,11 +6,11 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 ORD = ['', 'الأول', 'الثاني', 'الثالث', 'الرابع', 'الخامس', 'السادس', 'السابع', 'الثامن',
        'التاسع', 'العاشر', 'الحادي عشر', 'الثاني عشر', 'الثالث عشر', 'الرابع عشر', 'الخامس عشر']
 CHILDREN = [
-    {"id": "prep1", "label": "أولى إعدادي", "personal": "أنس وليد", "grade": "الصف الأول الإعدادي", "subjects": [
+    {"id": "prep1", "label": "أولى إعدادي", "grade": "الصف الأول الإعدادي", "subjects": [
         ("arabic", "اللغة العربية"), ("english", "اللغة الإنجليزية"), ("maths", "الرياضيات"),
         ("science", "العلوم"), ("social", "الدراسات الاجتماعية"), ("religion", "التربية الدينية"),
         ("ict", "الكمبيوتر وتكنولوجيا المعلومات")]},
-    {"id": "prim3", "label": "ثالثة ابتدائي", "personal": "مكة وليد", "grade": "الصف الثالث الابتدائي", "subjects": [
+    {"id": "prim3", "label": "ثالثة ابتدائي", "grade": "الصف الثالث الابتدائي", "subjects": [
         ("arabic", "اللغة العربية"), ("maths", "الرياضيات"), ("english", "اللغة الإنجليزية"),
         ("religion", "التربية الدينية")]},
 ]
@@ -71,8 +71,7 @@ def main():
         "children": [],
     }
     for c in CHILDREN:
-        cc = {"id": c["id"], "label": c["label"], "personal": c.get("personal", ""),
-              "grade": c["grade"], "subjects": []}
+        cc = {"id": c["id"], "label": c["label"], "grade": c["grade"], "subjects": []}
         for sid, label in c["subjects"]:
             s = {"id": sid, "label": label}
             q = info(f'{c["id"]}/{sid}-q.pdf')

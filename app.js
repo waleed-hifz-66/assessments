@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var BUILD = '2026-12-29 15:10';
+  var BUILD = '2026-12-29 15:11';
   var MANIFEST_URL = './content.json';
   var EMOJI = {
     arabic: '📖', english: '🔤', maths: '➗', science: '🔬',
@@ -30,6 +30,10 @@
     resume: document.getElementById('resume'),
     install: document.getElementById('install'),
     build: document.getElementById('build'),
+    namePrompt: document.getElementById('name-prompt'),
+    nameForm: document.getElementById('name-form'),
+    nameInput: document.getElementById('name-input'),
+    nameCancel: document.getElementById('name-cancel'),
     gradeLine: document.getElementById('grade-line'),
     toast: document.getElementById('toast'),
     offline: document.getElementById('offline')
@@ -85,13 +89,12 @@
         '</span>' +
         '<span class="arrow">‹</span>';
       b.querySelector('.name').textContent = child.label;
-      var kn = b.querySelector('.kidname');
-      if (kn) kn.textContent = child.personal || '';
       b.querySelector('.meta').textContent =
         ar(child.subjects.length) + ' مواد · ' + ar(countFiles(child)) + ' ملف';
       b.addEventListener('click', function () { go(child.id); });
       el.kids.appendChild(b);
       paintCardAvatars();
+      paintCardNames();
     });
 
     var last = readLast();
@@ -115,8 +118,8 @@
     var child = childById(childId);
     if (!child) { go(null); return; }
     currentChild = childId;
-    el.childTitle.textContent = child.personal || child.label;
     if (el.gradeLine) el.gradeLine.textContent = child.grade || child.label;
+    paintName(childId);
     paintAvatar(childId);
     el.subjectsList.innerHTML = '';
 
@@ -292,14 +295,17 @@
   var DB_STORE = 'photos';
   var dbPromise = null;
   var photoUrls = {};
+  var nameCache = {};
 
   function db() {
     if (dbPromise) return dbPromise;
     dbPromise = new Promise(function (resolve, reject) {
       if (!window.indexedDB) { reject(new Error('no idb')); return; }
-      var req = indexedDB.open(DB_NAME, 1);
+      var req = indexedDB.open(DB_NAME, 2);
       req.onupgradeneeded = function () {
-        if (!req.result.objectStoreNames.contains(DB_STORE)) req.result.createObjectStore(DB_STORE);
+        var dbx = req.result;
+        if (!dbx.objectStoreNames.contains(DB_STORE)) dbx.createObjectStore(DB_STORE);
+        if (!dbx.objectStoreNames.contains('names')) dbx.createObjectStore('names');
       };
       req.onsuccess = function () { resolve(req.result); };
       req.onerror = function () { reject(req.error); };
@@ -340,6 +346,29 @@
     }).catch(function () { return false; });
   }
 
+  function nameGet(id) {
+    return db().then(function (d) {
+      return new Promise(function (resolve) {
+        var tx = d.transaction('names', 'readonly');
+        var q = tx.objectStore('names').get(id);
+        q.onsuccess = function () { resolve((q.result || '').toString()); };
+        q.onerror = function () { resolve(''); };
+      });
+    }).catch(function () { return ''; });
+  }
+
+  function namePut(id, val) {
+    return db().then(function (d) {
+      return new Promise(function (resolve) {
+        var tx = d.transaction('names', 'readwrite');
+        if (val) tx.objectStore('names').put(val, id);
+        else tx.objectStore('names').delete(id);
+        tx.oncomplete = function () { resolve(true); };
+        tx.onerror = function () { resolve(false); };
+      });
+    }).catch(function () { return false; });
+  }
+
   function shrink(file) {
     return new Promise(function (resolve) {
       var url = URL.createObjectURL(file);
@@ -362,6 +391,40 @@
   function setPhotoUrl(id, blob) {
     if (photoUrls[id]) { URL.revokeObjectURL(photoUrls[id]); delete photoUrls[id]; }
     if (blob) photoUrls[id] = URL.createObjectURL(blob);
+  }
+
+  function loadNames() {
+    if (!data) return Promise.resolve();
+    return Promise.all(data.children.map(function (c) {
+      return nameGet(c.id).then(function (v) { nameCache[c.id] = v || ''; });
+    })).catch(function () {});
+  }
+
+  function paintName(id) {
+    if (!el.childTitle) return;
+    var v = nameCache[id] || '';
+    if (v) {
+      el.childTitle.textContent = v;
+      el.childTitle.hidden = false;
+      el.namePrompt.hidden = true;
+    } else {
+      el.childTitle.textContent = '';
+      el.childTitle.hidden = true;
+      el.namePrompt.hidden = false;
+    }
+    if (el.nameForm) el.nameForm.hidden = true;
+  }
+
+  function paintCardNames() {
+    var cards = el.kids.querySelectorAll('.kid');
+    for (var i = 0; i < cards.length; i++) {
+      var id = cards[i].getAttribute('data-child');
+      var kn = cards[i].querySelector('.kidname');
+      if (!kn) continue;
+      var v = nameCache[id] || '';
+      kn.textContent = v;
+      kn.hidden = !v;
+    }
   }
 
   function loadPhotos() {
@@ -403,7 +466,7 @@
 
   /* ---------- data ---------- */
   function paint() {
-    loadPhotos().then(function () {
+    Promise.all([loadPhotos(), loadNames()]).then(function () {
       renderHome();
       show(location.hash.replace('#', '') || null);
     });
@@ -503,6 +566,29 @@
         });
       });
     }
+  }
+
+  /* ---------- local name field ---------- */
+  if (el.namePrompt && el.nameForm) {
+    el.namePrompt.addEventListener('click', function () {
+      el.nameForm.hidden = false;
+      el.namePrompt.hidden = true;
+      el.nameInput.value = nameCache[currentChild] || '';
+      el.nameInput.focus();
+    });
+    el.nameCancel.addEventListener('click', function () {
+      el.nameForm.hidden = true;
+      paintName(currentChild);
+    });
+    el.nameForm.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var v = (el.nameInput.value || '').trim();
+      namePut(currentChild, v).then(function () {
+        nameCache[currentChild] = v;
+        paintName(currentChild);
+        paintCardNames();
+      });
+    });
   }
 
   /* ---------- install ---------- */

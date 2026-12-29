@@ -45,7 +45,7 @@ main{max-width:640px;margin:0 auto;padding:16px 14px 28px}
 }
 .kid:active{transform:scale(.985)}
 .kid .ico{
-  flex:0 0 64px;height:64px;border-radius:18px;
+  flex:0 0 76px;height:76px;border-radius:20px;
   display:flex;align-items:center;justify-content:center;
   font-size:30px;background:var(--brand-soft);
 }
@@ -73,15 +73,27 @@ main{max-width:640px;margin:0 auto;padding:16px 14px 28px}
 }
 .profile h2{margin:0;font-size:22px;font-weight:700;text-align:center}
 .grade-line{margin:2px 0 0;font-size:13.5px;color:var(--ink-soft);text-align:center}
+.ctitle{margin:0;font-size:22px;font-weight:700;text-align:center}
+.name-prompt{
+  background:none;border:1px dashed #a9c9c5;border-radius:12px;
+  padding:8px 14px;color:#3c5f5b;font-family:inherit;font-size:15px;cursor:pointer;
+}
+.name-form{display:flex;gap:6px;align-items:center;width:100%;max-width:320px}
+.name-form input{
+  flex:1 1 auto;min-width:0;padding:9px 12px;border-radius:11px;
+  border:1.5px solid #9ec9c3;font-family:inherit;font-size:16px;text-align:center;
+}
+.name-save{background:var(--brand);color:#fff;border:0;border-radius:11px;padding:9px 14px;font-family:inherit;font-size:14px;font-weight:600}
+.name-cancel{background:#f1f4f4;color:#4a5c5a;border:0;border-radius:11px;padding:9px 12px;font-family:inherit;font-size:14px}
 .avatar{
-  width:120px;height:120px;border-radius:50%;
+  width:max(170px, 45vw);height:max(170px, 45vw);border-radius:50%;
   border:3px solid #cfe0dd;background:#eef4f3 center/cover no-repeat;
   display:flex;align-items:center;justify-content:center;
   padding:0;cursor:pointer;overflow:hidden;
   box-shadow:0 6px 18px rgba(16,40,38,.10);
 }
 .avatar.has-photo .avatar-ph{display:none}
-.avatar-ph{font-size:54px;color:#9db4b1}
+.avatar-ph{font-size:72px;color:#9db4b1}
 .linkish{
   background:none;border:0;color:#9a5b12;font-family:inherit;font-size:12.5px;
   text-decoration:underline;padding:4px 2px;cursor:pointer;

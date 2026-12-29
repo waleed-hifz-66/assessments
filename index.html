@@ -46,7 +46,13 @@
       <button id="avatar" class="avatar" aria-label="اختار صورة للبروفايل">
         <span class="avatar-ph" aria-hidden="true">👤</span>
       </button>
-      <h2 id="child-title"></h2>
+      <h2 id="child-title" class="ctitle" hidden></h2>
+      <button id="name-prompt" class="name-prompt" type="button">اضغط لتكتب الاسم</button>
+      <form id="name-form" class="name-form" hidden>
+        <input id="name-input" type="text" maxlength="30" placeholder="الاسم" autocomplete="off">
+        <button type="submit" class="name-save">حفظ</button>
+        <button type="button" id="name-cancel" class="name-cancel">إلغاء</button>
+      </form>
       <p class="grade-line" id="grade-line"></p>
       <button id="remove-photo" class="linkish" hidden>امسح الصورة</button>
     </div>
