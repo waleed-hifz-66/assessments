@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var BUILD = '2026-12-29 15:08';
+  var BUILD = '2026-12-29 15:09';
   var MANIFEST_URL = './content.json';
   var EMOJI = {
     arabic: '📖', english: '🔤', maths: '➗', science: '🔬',
@@ -139,6 +139,9 @@
         btns.appendChild(fileRow(child, s, 'a'));
       }
       card.appendChild(btns);
+      if (s.weeks && s.weeks.length) {
+        card.appendChild(weekList(child, s));
+      }
 
       el.subjectsList.appendChild(card);
     });
@@ -195,6 +198,48 @@
     block.appendChild(dl);
 
     return block;
+  }
+
+  function weekList(child, s) {
+    var wrap = document.createElement('details');
+    wrap.className = 'wk';
+    var sum = document.createElement('summary');
+    sum.textContent = 'الأسبوع لوحده (' + ar(s.weeks.length) + ' أسابيع)';
+    wrap.appendChild(sum);
+
+    s.weeks.forEach(function (w) {
+      var row = document.createElement('div');
+      row.className = 'wkrow';
+      var lab = document.createElement('div');
+      lab.className = 'wklab';
+      lab.textContent = w.label;
+      row.appendChild(lab);
+
+      var acts = document.createElement('div');
+      acts.className = 'wkacts';
+      [['q', 'أسئلة'], ['a', 'إجابات']].forEach(function (pair) {
+        var kind = pair[0], txt = pair[1];
+        if (!w[kind]) return;
+        var open = document.createElement('a');
+        open.className = 'wkbtn ' + kind;
+        open.href = w[kind].file;
+        open.target = '_blank';
+        open.rel = 'noopener';
+        open.textContent = txt;
+        acts.appendChild(open);
+
+        var dl = document.createElement('a');
+        dl.className = 'wkdl';
+        dl.href = w[kind].file;
+        dl.setAttribute('download', dlName(child, s, kind).replace('.pdf', '-w' + ('0' + w.n).slice(-2) + '.pdf'));
+        dl.textContent = '⬇';
+        dl.setAttribute('aria-label', 'تنزيل ' + txt + ' ' + w.label);
+        acts.appendChild(dl);
+      });
+      row.appendChild(acts);
+      wrap.appendChild(row);
+    });
+    return wrap;
   }
 
   function openFile(child, s, which) {

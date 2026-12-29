@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29T12:41Z",
+ "version": "2026-12-29T13:09Z",
  "term": "الترم الأول ٢٠٢٦/٢٠٢٧",
  "children": [
   {
@@ -47,7 +47,105 @@
       "file": "prep1/maths-a.pdf",
       "pages": 52,
       "mb": 1.9
-     }
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "q": {
+        "file": "prep1/maths/w01-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "q": {
+        "file": "prep1/maths/w02-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "q": {
+        "file": "prep1/maths/w03-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "q": {
+        "file": "prep1/maths/w04-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "q": {
+        "file": "prep1/maths/w05-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "q": {
+        "file": "prep1/maths/w06-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "q": {
+        "file": "prep1/maths/w07-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "q": {
+        "file": "prep1/maths/w08-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "q": {
+        "file": "prep1/maths/w09-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "q": {
+        "file": "prep1/maths/w10-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "q": {
+        "file": "prep1/maths/w11-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 12,
+       "label": "الأسبوع الثاني عشر",
+       "q": {
+        "file": "prep1/maths/w12-q.pdf",
+        "pages": 8
+       }
+      }
+     ]
     },
     {
      "id": "science",
@@ -133,7 +231,121 @@
       "file": "prim3/maths-a.pdf",
       "pages": 45,
       "mb": 4.3
-     }
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "q": {
+        "file": "prim3/maths/w01-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "q": {
+        "file": "prim3/maths/w02-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "q": {
+        "file": "prim3/maths/w03-q.pdf",
+        "pages": 2
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "q": {
+        "file": "prim3/maths/w04-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "q": {
+        "file": "prim3/maths/w05-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "q": {
+        "file": "prim3/maths/w06-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "q": {
+        "file": "prim3/maths/w07-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "q": {
+        "file": "prim3/maths/w08-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "q": {
+        "file": "prim3/maths/w09-q.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "q": {
+        "file": "prim3/maths/w10-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "q": {
+        "file": "prim3/maths/w11-q.pdf",
+        "pages": 10
+       }
+      },
+      {
+       "n": 12,
+       "label": "الأسبوع الثاني عشر",
+       "q": {
+        "file": "prim3/maths/w12-q.pdf",
+        "pages": 3
+       }
+      },
+      {
+       "n": 13,
+       "label": "الأسبوع الثالث عشر",
+       "q": {
+        "file": "prim3/maths/w13-q.pdf",
+        "pages": 5
+       }
+      },
+      {
+       "n": 14,
+       "label": "الأسبوع الرابع عشر",
+       "q": {
+        "file": "prim3/maths/w14-q.pdf",
+        "pages": 9
+       }
+      }
+     ]
     },
     {
      "id": "english",
@@ -147,7 +359,81 @@
       "file": "prim3/english-a.pdf",
       "pages": 70,
       "mb": 6.5
-     }
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "a": {
+        "file": "prim3/english/w01-a.pdf",
+        "pages": 5
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "a": {
+        "file": "prim3/english/w02-a.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "a": {
+        "file": "prim3/english/w03-a.pdf",
+        "pages": 6
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "a": {
+        "file": "prim3/english/w04-a.pdf",
+        "pages": 13
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "a": {
+        "file": "prim3/english/w05-a.pdf",
+        "pages": 7
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "a": {
+        "file": "prim3/english/w06-a.pdf",
+        "pages": 11
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "a": {
+        "file": "prim3/english/w07-a.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "a": {
+        "file": "prim3/english/w08-a.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "a": {
+        "file": "prim3/english/w09-a.pdf",
+        "pages": 13
+       }
+      }
+     ]
     },
     {
      "id": "religion",
@@ -161,7 +447,189 @@
       "file": "prim3/religion-a.pdf",
       "pages": 15,
       "mb": 1.2
-     }
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "a": {
+        "file": "prim3/religion/w01-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w01-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "a": {
+        "file": "prim3/religion/w02-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w02-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "a": {
+        "file": "prim3/religion/w03-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w03-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "a": {
+        "file": "prim3/religion/w04-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w04-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "a": {
+        "file": "prim3/religion/w05-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w05-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "a": {
+        "file": "prim3/religion/w06-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w06-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "a": {
+        "file": "prim3/religion/w07-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w07-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "a": {
+        "file": "prim3/religion/w08-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w08-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "a": {
+        "file": "prim3/religion/w09-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w09-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "a": {
+        "file": "prim3/religion/w10-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w10-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "a": {
+        "file": "prim3/religion/w11-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w11-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 12,
+       "label": "الأسبوع الثاني عشر",
+       "a": {
+        "file": "prim3/religion/w12-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w12-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 13,
+       "label": "الأسبوع الثالث عشر",
+       "a": {
+        "file": "prim3/religion/w13-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w13-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 14,
+       "label": "الأسبوع الرابع عشر",
+       "a": {
+        "file": "prim3/religion/w14-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w14-q.pdf",
+        "pages": 1
+       }
+      },
+      {
+       "n": 15,
+       "label": "الأسبوع الخامس عشر",
+       "a": {
+        "file": "prim3/religion/w15-a.pdf",
+        "pages": 1
+       },
+       "q": {
+        "file": "prim3/religion/w15-q.pdf",
+        "pages": 1
+       }
+      }
+     ]
     }
    ]
   }
