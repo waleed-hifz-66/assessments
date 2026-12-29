@@ -1,0 +1,154 @@
+{
+ "version": "2026-12-29T12:25Z",
+ "term": "الترم الأول ٢٠٢٦/٢٠٢٧",
+ "children": [
+  {
+   "id": "prep1",
+   "label": "أولى إعدادي",
+   "grade": "الصف الأول الإعدادي",
+   "subjects": [
+    {
+     "id": "arabic",
+     "label": "اللغة العربية",
+     "q": {
+      "file": "prep1/arabic-q.pdf",
+      "pages": 37,
+      "mb": 3.2
+     },
+     "a": {
+      "file": "prep1/arabic-a.pdf",
+      "pages": 37,
+      "mb": 5.4
+     }
+    },
+    {
+     "id": "english",
+     "label": "اللغة الإنجليزية",
+     "q": {
+      "file": "prep1/english-q.pdf",
+      "pages": 38,
+      "mb": 4.0
+     },
+     "a": {
+      "file": "prep1/english-a.pdf",
+      "pages": 38,
+      "mb": 4.9
+     }
+    },
+    {
+     "id": "maths",
+     "label": "الرياضيات",
+     "q": {
+      "file": "prep1/maths-q.pdf",
+      "pages": 33,
+      "mb": 3.4
+     }
+    },
+    {
+     "id": "science",
+     "label": "العلوم",
+     "q": {
+      "file": "prep1/science-q.pdf",
+      "pages": 25,
+      "mb": 3.1
+     },
+     "a": {
+      "file": "prep1/science-a.pdf",
+      "pages": 46,
+      "mb": 3.4
+     }
+    },
+    {
+     "id": "social",
+     "label": "الدراسات الاجتماعية",
+     "q": {
+      "file": "prep1/social-q.pdf",
+      "pages": 26,
+      "mb": 2.5
+     },
+     "a": {
+      "file": "prep1/social-a.pdf",
+      "pages": 43,
+      "mb": 3.0
+     }
+    },
+    {
+     "id": "religion",
+     "label": "التربية الدينية",
+     "q": {
+      "file": "prep1/religion-q.pdf",
+      "pages": 15,
+      "mb": 1.6
+     }
+    },
+    {
+     "id": "ict",
+     "label": "الكمبيوتر وتكنولوجيا المعلومات",
+     "q": {
+      "file": "prep1/ict-q.pdf",
+      "pages": 26,
+      "mb": 2.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "prim3",
+   "label": "ثالثة ابتدائي",
+   "grade": "الصف الثالث الابتدائي",
+   "subjects": [
+    {
+     "id": "arabic",
+     "label": "اللغة العربية",
+     "q": {
+      "file": "prim3/arabic-q.pdf",
+      "pages": 50,
+      "mb": 0.9
+     }
+    },
+    {
+     "id": "maths",
+     "label": "الرياضيات",
+     "q": {
+      "file": "prim3/maths-q.pdf",
+      "pages": 64,
+      "mb": 4.1
+     },
+     "a": {
+      "file": "prim3/maths-a.pdf",
+      "pages": 45,
+      "mb": 4.3
+     }
+    },
+    {
+     "id": "english",
+     "label": "اللغة الإنجليزية",
+     "q": {
+      "file": "prim3/english-q.pdf",
+      "pages": 70,
+      "mb": 5.6
+     },
+     "a": {
+      "file": "prim3/english-a.pdf",
+      "pages": 70,
+      "mb": 6.5
+     }
+    },
+    {
+     "id": "religion",
+     "label": "التربية الدينية",
+     "q": {
+      "file": "prim3/religion-q.pdf",
+      "pages": 15,
+      "mb": 1.6
+     },
+     "a": {
+      "file": "prim3/religion-a.pdf",
+      "pages": 15,
+      "mb": 1.2
+     }
+    }
+   ]
+  }
+ ]
+}
