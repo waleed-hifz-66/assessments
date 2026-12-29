@@ -41,16 +41,19 @@ def main():
             s = {"id": sid, "label": label}
             q = info(f'{c["id"]}/{sid}-q.pdf')
             a = info(f'{c["id"]}/{sid}-a.pdf')
+            b = info(f'{c["id"]}/{sid}-b.pdf')
             if q:
                 s["q"] = q
             if a:
                 s["a"] = a
-            if q or a:
+            if b:
+                s["b"] = b
+            if q or a or b:
                 cc["subjects"].append(s)
         out["children"].append(cc)
     with open(os.path.join(ROOT, "content.json"), "w", encoding="utf-8") as fh:
         fh.write(json.dumps(out, ensure_ascii=False, indent=1))
-    n = sum(1 for c in out["children"] for s in c["subjects"] for k in ("q", "a") if k in s)
+    n = sum(1 for c in out["children"] for s in c["subjects"] for k in ("q", "a", "b") if k in s)
     print("content.json written:", n, "files indexed")
 
 

@@ -91,6 +91,7 @@ main{max-width:640px;margin:0 auto;padding:16px 14px 28px}
 .btn.q{background:var(--brand);color:#fff}
 .btn.a{background:#fff;color:var(--brand-dark);border-color:#bcd9d5}
 .btn:active{filter:brightness(.96)}
+.btn.b{grid-column:1 / -1;background:#0b5a54;color:#fff;font-size:15px}
 .btn.pending{
   background:#f1f4f4;color:#8b9a99;border-color:#e6ebeb;
   font-weight:500;font-size:14px;pointer-events:none;

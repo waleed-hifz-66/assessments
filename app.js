@@ -53,8 +53,12 @@
 
   function countFiles(child) {
     var n = 0;
-    child.subjects.forEach(function (s) { if (s.q) n++; if (s.a) n++; });
+    child.subjects.forEach(function (s) { if (s.q) n++; if (s.a) n++; if (s.b) n++; });
     return n;
+  }
+
+  function whichLabel(w) {
+    return w === 'a' ? 'الإجابات' : (w === 'b' ? 'الكتاب كامل' : 'الأسئلة');
   }
 
   /* ---------- home ---------- */
@@ -86,7 +90,7 @@
       if (s) {
         el.resume.hidden = false;
         el.resume.querySelector('.resume-txt').textContent =
-          'كمّل من هنا: ' + s.label + ' — ' + (last.which === 'a' ? 'الإجابات' : 'الأسئلة');
+          'كمّل من هنا: ' + s.label + ' — ' + whichLabel(last.which);
         el.resume.onclick = function () {
           openFile(c, s, last.which);
         };
@@ -119,15 +123,19 @@
 
       var btns = document.createElement('div');
       btns.className = 'btns';
-      btns.appendChild(makeBtn(child, s, 'q'));
-      btns.appendChild(makeBtn(child, s, 'a'));
+      if (s.b) {
+        btns.appendChild(makeBtn(child, s, 'b'));
+      } else {
+        btns.appendChild(makeBtn(child, s, 'q'));
+        btns.appendChild(makeBtn(child, s, 'a'));
+      }
       card.appendChild(btns);
 
       el.subjectsList.appendChild(card);
     });
 
     var pending = 0;
-    child.subjects.forEach(function (s) { if (s.q && !s.a) pending++; });
+    child.subjects.forEach(function (s) { if (s.q && !s.a && !s.b) pending++; });
     el.subjFoot.textContent = pending
       ? 'الإجابات اللي لسه بتتكتب هتنزل لوحدها هنا أول ما تخلص.'
       : '';
@@ -146,7 +154,7 @@
     a.href = f.file;
     a.target = '_blank';
     a.rel = 'noopener';
-    a.textContent = which === 'a' ? 'الإجابات' : 'الأسئلة';
+    a.textContent = which === 'b' ? 'الكتاب كامل — أسئلة وإجابات' : whichLabel(which);
     a.addEventListener('click', function () {
       saveLast({ child: child.id, subj: s.id, which: which, ts: Date.now() });
     });

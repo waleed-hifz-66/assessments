@@ -105,8 +105,8 @@
     {
      "id": "arabic",
      "label": "اللغة العربية",
-     "q": {
-      "file": "prim3/arabic-q.pdf",
+     "b": {
+      "file": "prim3/arabic-b.pdf",
       "pages": 50,
       "mb": 0.9
      }
