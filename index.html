@@ -40,10 +40,18 @@
 
   <!-- شاشة المواد -->
   <section id="view-subjects" class="view" hidden>
-    <div class="subj-bar">
+    <div class="profile">
       <button id="back" class="back" aria-label="رجوع">→</button>
-      <h2 id="child-title"></h2>
+      <button id="avatar" class="avatar" aria-label="اختار صورة للبروفايل">
+        <span class="avatar-ph" aria-hidden="true">👤</span>
+      </button>
+      <div class="profile-txt">
+        <h2 id="child-title"></h2>
+        <p class="profile-hint">الصورة على الجهاز بس</p>
+      </div>
+      <button id="remove-photo" class="linkish" hidden>امسح</button>
     </div>
+    <input id="photo-input" type="file" accept="image/*" hidden>
     <div id="subjects" class="subjects"></div>
     <p class="foot" id="subj-foot"></p>
   </section>

@@ -65,9 +65,25 @@ main{max-width:640px;margin:0 auto;padding:16px 14px 28px}
 }
 .resume .resume-ico{font-size:18px}
 
-/* شاشة المواد */
-.subj-bar{display:flex;align-items:center;gap:10px;margin:0 0 12px}
-.subj-bar h2{margin:0;font-size:19px}
+/* شاشة المواد + صورة البروفايل */
+.profile{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.profile-txt{flex:1 1 auto;min-width:0}
+.profile-txt h2{margin:0;font-size:19px}
+.profile-hint{margin:0;font-size:11.5px;color:var(--ink-soft)}
+.avatar{
+  flex:0 0 56px;width:56px;height:56px;border-radius:50%;
+  border:2px solid #cfe0dd;background:#eef4f3 center/cover no-repeat;
+  display:flex;align-items:center;justify-content:center;
+  padding:0;cursor:pointer;overflow:hidden;
+}
+.avatar.has-photo .avatar-ph{display:none}
+.avatar-ph{font-size:24px;color:#9db4b1}
+.linkish{
+  background:none;border:0;color:#9a5b12;font-family:inherit;font-size:12.5px;
+  text-decoration:underline;padding:4px 2px;cursor:pointer;
+}
+.kid .ico.has-photo{background-size:cover;background-position:center}
+.kid .ico.has-photo span{display:none}
 .back{
   width:40px;height:40px;border-radius:12px;border:1px solid var(--line);
   background:var(--card);color:var(--ink);font-size:19px;line-height:1;cursor:pointer;

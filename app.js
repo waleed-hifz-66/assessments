@@ -23,6 +23,9 @@
     subjectsList: document.getElementById('subjects'),
     subjFoot: document.getElementById('subj-foot'),
     back: document.getElementById('back'),
+    avatar: document.getElementById('avatar'),
+    photoInput: document.getElementById('photo-input'),
+    removePhoto: document.getElementById('remove-photo'),
     resume: document.getElementById('resume'),
     install: document.getElementById('install'),
     toast: document.getElementById('toast'),
@@ -69,6 +72,7 @@
       var b = document.createElement('button');
       b.className = 'kid' + (i % 2 ? ' k2' : '');
       b.type = 'button';
+      b.setAttribute('data-child', child.id);
       b.innerHTML =
         '<span class="ico">' + (i % 2 ? '🎒' : '📘') + '</span>' +
         '<span class="txt">' +
@@ -81,6 +85,7 @@
         ar(child.subjects.length) + ' مواد · ' + ar(countFiles(child)) + ' ملف';
       b.addEventListener('click', function () { go(child.id); });
       el.kids.appendChild(b);
+      paintCardAvatars();
     });
 
     var last = readLast();
@@ -105,6 +110,7 @@
     if (!child) { go(null); return; }
     currentChild = childId;
     el.childTitle.textContent = child.label;
+    paintAvatar(childId);
     el.subjectsList.innerHTML = '';
 
     child.subjects.forEach(function (s) {
@@ -227,10 +233,128 @@
 
   el.back.addEventListener('click', function () { go(null); });
 
+  /* ---------- profile photos: on this device only ----------
+     Stored in IndexedDB as a Blob, shown through a blob: URL.
+     Nothing here ever sends the image anywhere: no fetch, no upload. */
+  var DB_NAME = 'assess-media';
+  var DB_STORE = 'photos';
+  var dbPromise = null;
+  var photoUrls = {};
+
+  function db() {
+    if (dbPromise) return dbPromise;
+    dbPromise = new Promise(function (resolve, reject) {
+      if (!window.indexedDB) { reject(new Error('no idb')); return; }
+      var req = indexedDB.open(DB_NAME, 1);
+      req.onupgradeneeded = function () {
+        if (!req.result.objectStoreNames.contains(DB_STORE)) req.result.createObjectStore(DB_STORE);
+      };
+      req.onsuccess = function () { resolve(req.result); };
+      req.onerror = function () { reject(req.error); };
+    });
+    return dbPromise;
+  }
+
+  function photoGet(id) {
+    return db().then(function (d) {
+      return new Promise(function (resolve) {
+        var tx = d.transaction(DB_STORE, 'readonly');
+        var q = tx.objectStore(DB_STORE).get(id);
+        q.onsuccess = function () { resolve(q.result || null); };
+        q.onerror = function () { resolve(null); };
+      });
+    }).catch(function () { return null; });
+  }
+
+  function photoPut(id, blob) {
+    return db().then(function (d) {
+      return new Promise(function (resolve, reject) {
+        var tx = d.transaction(DB_STORE, 'readwrite');
+        tx.objectStore(DB_STORE).put(blob, id);
+        tx.oncomplete = function () { resolve(true); };
+        tx.onerror = function () { reject(tx.error); };
+      });
+    });
+  }
+
+  function photoDel(id) {
+    return db().then(function (d) {
+      return new Promise(function (resolve) {
+        var tx = d.transaction(DB_STORE, 'readwrite');
+        tx.objectStore(DB_STORE).delete(id);
+        tx.oncomplete = function () { resolve(true); };
+        tx.onerror = function () { resolve(false); };
+      });
+    }).catch(function () { return false; });
+  }
+
+  function shrink(file) {
+    return new Promise(function (resolve) {
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () {
+        var max = 512;
+        var scale = Math.min(1, max / Math.max(img.width, img.height));
+        var c = document.createElement('canvas');
+        c.width = Math.max(1, Math.round(img.width * scale));
+        c.height = Math.max(1, Math.round(img.height * scale));
+        c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        c.toBlob(function (b) { resolve(b || file); }, 'image/jpeg', 0.86);
+      };
+      img.onerror = function () { URL.revokeObjectURL(url); resolve(file); };
+      img.src = url;
+    });
+  }
+
+  function setPhotoUrl(id, blob) {
+    if (photoUrls[id]) { URL.revokeObjectURL(photoUrls[id]); delete photoUrls[id]; }
+    if (blob) photoUrls[id] = URL.createObjectURL(blob);
+  }
+
+  function loadPhotos() {
+    if (!data) return Promise.resolve();
+    return Promise.all(data.children.map(function (c) {
+      if (photoUrls[c.id]) return null;
+      return photoGet(c.id).then(function (b) { if (b) setPhotoUrl(c.id, b); });
+    })).catch(function () {});
+  }
+
+  function paintAvatar(id) {
+    if (!el.avatar) return;
+    if (photoUrls[id]) {
+      el.avatar.style.backgroundImage = 'url("' + photoUrls[id] + '")';
+      el.avatar.classList.add('has-photo');
+      el.removePhoto.hidden = false;
+    } else {
+      el.avatar.style.backgroundImage = '';
+      el.avatar.classList.remove('has-photo');
+      el.removePhoto.hidden = true;
+    }
+  }
+
+  function paintCardAvatars() {
+    var cards = el.kids.querySelectorAll('.kid');
+    for (var i = 0; i < cards.length; i++) {
+      var id = cards[i].getAttribute('data-child');
+      var ico = cards[i].querySelector('.ico');
+      if (!id || !ico) continue;
+      if (photoUrls[id]) {
+        ico.style.backgroundImage = 'url("' + photoUrls[id] + '")';
+        ico.classList.add('has-photo');
+      } else {
+        ico.style.backgroundImage = '';
+        ico.classList.remove('has-photo');
+      }
+    }
+  }
+
   /* ---------- data ---------- */
   function paint() {
-    renderHome();
-    show(location.hash.replace('#', '') || null);
+    loadPhotos().then(function () {
+      renderHome();
+      show(location.hash.replace('#', '') || null);
+    });
   }
 
   function apply(j) {
@@ -296,6 +420,38 @@
   }
   window.addEventListener('online', function () { netState(); loadData(); });
   window.addEventListener('offline', netState);
+
+  /* ---------- profile photo actions ---------- */
+  if (el.avatar && el.photoInput) {
+    el.avatar.addEventListener('click', function () { el.photoInput.click(); });
+
+    el.photoInput.addEventListener('change', function () {
+      var file = el.photoInput.files && el.photoInput.files[0];
+      if (!file || !currentChild) return;
+      shrink(file).then(function (blob) {
+        return photoPut(currentChild, blob).then(function () {
+          setPhotoUrl(currentChild, blob);
+          paintAvatar(currentChild);
+          paintCardAvatars();
+        });
+      }).catch(function () {
+        toast('مش عارف يحفظ الصورة على الجهاز');
+      }).then(function () {
+        el.photoInput.value = '';
+      });
+    });
+
+    if (el.removePhoto) {
+      el.removePhoto.addEventListener('click', function () {
+        if (!currentChild) return;
+        photoDel(currentChild).then(function () {
+          setPhotoUrl(currentChild, null);
+          paintAvatar(currentChild);
+          paintCardAvatars();
+        });
+      });
+    }
+  }
 
   /* ---------- install ---------- */
   var deferredPrompt = null;
