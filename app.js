@@ -2,11 +2,11 @@
 (function () {
   'use strict';
 
-  var BUILD = '2026-12-29 15:16';
+  var BUILD = '2026-12-29 15:19';
   var MANIFEST_URL = './content.json';
   var EMOJI = {
     arabic: '📖', english: '🔤', maths: '➗', science: '🔬',
-    social: '🌍', religion: '🕌', ict: '💻'
+    social: '🌍', religion: '🕌', ict: '💻', french: '🗣️'
   };
   var AR_NUM = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
   function ar(n) {
@@ -140,7 +140,13 @@
 
       var btns = document.createElement('div');
       btns.className = 'files';
-      if (s.b) {
+      if (s.soon) {
+        card.className = 'subject soon';
+        var chip = document.createElement('span');
+        chip.className = 'soonchip';
+        chip.textContent = 'قريبًا';
+        btns.appendChild(chip);
+      } else if (s.b) {
         btns.appendChild(fileRow(child, s, 'b'));
       } else {
         btns.appendChild(fileRow(child, s, 'q'));

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29T13:16Z",
+ "version": "2026-12-29T13:18Z",
  "term": "الترم الأول ٢٠٢٦/٢٠٢٧",
  "children": [
   {
@@ -1206,6 +1206,184 @@
        }
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "sec1",
+   "label": "أولى ثانوي",
+   "grade": "الصف الأول الثانوي",
+   "subjects": [
+    {
+     "id": "arabic",
+     "label": "اللغة العربية",
+     "soon": true
+    },
+    {
+     "id": "english",
+     "label": "اللغة الإنجليزية",
+     "q": {
+      "file": "sec1/english-q.pdf",
+      "pages": 61,
+      "mb": 3.3
+     },
+     "a": {
+      "file": "sec1/english-a.pdf",
+      "pages": 22,
+      "mb": 0.3
+     },
+     "weeks": [
+      {
+       "n": 1,
+       "label": "الأسبوع الأول",
+       "q": {
+        "file": "sec1/english/w01-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 2,
+       "label": "الأسبوع الثاني",
+       "q": {
+        "file": "sec1/english/w02-q.pdf",
+        "pages": 5
+       }
+      },
+      {
+       "n": 3,
+       "label": "الأسبوع الثالث",
+       "q": {
+        "file": "sec1/english/w03-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 4,
+       "label": "الأسبوع الرابع",
+       "q": {
+        "file": "sec1/english/w04-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 5,
+       "label": "الأسبوع الخامس",
+       "q": {
+        "file": "sec1/english/w05-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 6,
+       "label": "الأسبوع السادس",
+       "q": {
+        "file": "sec1/english/w06-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 7,
+       "label": "الأسبوع السابع",
+       "q": {
+        "file": "sec1/english/w07-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 8,
+       "label": "الأسبوع الثامن",
+       "q": {
+        "file": "sec1/english/w08-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 9,
+       "label": "الأسبوع التاسع",
+       "q": {
+        "file": "sec1/english/w09-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 10,
+       "label": "الأسبوع العاشر",
+       "q": {
+        "file": "sec1/english/w10-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 11,
+       "label": "الأسبوع الحادي عشر",
+       "q": {
+        "file": "sec1/english/w11-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 12,
+       "label": "الأسبوع الثاني عشر",
+       "q": {
+        "file": "sec1/english/w12-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 13,
+       "label": "الأسبوع الثالث عشر",
+       "q": {
+        "file": "sec1/english/w13-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 14,
+       "label": "الأسبوع الرابع عشر",
+       "q": {
+        "file": "sec1/english/w14-q.pdf",
+        "pages": 4
+       }
+      },
+      {
+       "n": 15,
+       "label": "الأسبوع الخامس عشر",
+       "q": {
+        "file": "sec1/english/w15-q.pdf",
+        "pages": 4
+       }
+      }
+     ]
+    },
+    {
+     "id": "french",
+     "label": "اللغة الفرنسية",
+     "soon": true
+    },
+    {
+     "id": "maths",
+     "label": "الرياضيات",
+     "soon": true
+    },
+    {
+     "id": "science",
+     "label": "العلوم",
+     "soon": true
+    },
+    {
+     "id": "social",
+     "label": "الدراسات الاجتماعية",
+     "soon": true
+    },
+    {
+     "id": "religion",
+     "label": "التربية الدينية",
+     "soon": true
+    },
+    {
+     "id": "ict",
+     "label": "الحاسب الآلي",
+     "soon": true
     }
    ]
   }

@@ -13,6 +13,10 @@ CHILDREN = [
     {"id": "prim3", "label": "ثالثة ابتدائي", "grade": "الصف الثالث الابتدائي", "subjects": [
         ("arabic", "اللغة العربية"), ("maths", "الرياضيات"), ("english", "اللغة الإنجليزية"),
         ("religion", "التربية الدينية")]},
+    {"id": "sec1", "label": "أولى ثانوي", "grade": "الصف الأول الثانوي", "subjects": [
+        ("arabic", "اللغة العربية"), ("english", "اللغة الإنجليزية"), ("french", "اللغة الفرنسية"),
+        ("maths", "الرياضيات"), ("science", "العلوم"), ("social", "الدراسات الاجتماعية"),
+        ("religion", "التربية الدينية"), ("ict", "الحاسب الآلي")]},
 ]
 
 
@@ -87,6 +91,9 @@ def main():
             if wk:
                 s["weeks"] = wk
             if q or a or b:
+                cc["subjects"].append(s)
+            else:
+                s["soon"] = True
                 cc["subjects"].append(s)
         out["children"].append(cc)
     with open(os.path.join(ROOT, "content.json"), "w", encoding="utf-8") as fh:
