@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var BUILD = '2026-12-29 15:35';
+  var BUILD = '2026-12-29 15:36';
   var MANIFEST_URL = './content.json';
   var EMOJI = {
     arabic: '📖', english: '🔤', maths: '➗', science: '🔬',

@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29T13:19Z",
+ "version": "2026-12-29T13:36Z",
  "term": "الترم الأول ٢٠٢٦/٢٠٢٧",
  "children": [
   {
@@ -1220,7 +1220,7 @@
      "q": {
       "file": "sec1/arabic-q.pdf",
       "pages": 99,
-      "mb": 10.9
+      "mb": 5.8
      },
      "weeks": [
       {
@@ -1351,7 +1351,7 @@
      "q": {
       "file": "sec1/english-q.pdf",
       "pages": 61,
-      "mb": 3.3
+      "mb": 2.7
      },
      "a": {
       "file": "sec1/english-a.pdf",
@@ -1487,7 +1487,7 @@
      "q": {
       "file": "sec1/french-q.pdf",
       "pages": 60,
-      "mb": 11.4
+      "mb": 10.1
      },
      "weeks": [
       {
@@ -1618,7 +1618,7 @@
      "q": {
       "file": "sec1/maths-q.pdf",
       "pages": 128,
-      "mb": 7.5
+      "mb": 7.0
      },
      "weeks": [
       {
@@ -1749,7 +1749,7 @@
      "q": {
       "file": "sec1/science-q.pdf",
       "pages": 140,
-      "mb": 8.8
+      "mb": 4.4
      },
      "weeks": [
       {
@@ -1864,7 +1864,7 @@
      "q": {
       "file": "sec1/history-q.pdf",
       "pages": 76,
-      "mb": 9.8
+      "mb": 4.2
      },
      "weeks": [
       {
@@ -1995,7 +1995,7 @@
      "q": {
       "file": "sec1/philosophy-q.pdf",
       "pages": 112,
-      "mb": 18.3
+      "mb": 12.1
      },
      "weeks": [
       {
@@ -2126,7 +2126,7 @@
      "q": {
       "file": "sec1/religion-q.pdf",
       "pages": 30,
-      "mb": 5.0
+      "mb": 3.8
      },
      "weeks": [
       {
@@ -2257,7 +2257,7 @@
      "q": {
       "file": "sec1/ai-q.pdf",
       "pages": 83,
-      "mb": 6.9
+      "mb": 2.1
      },
      "weeks": [
       {
