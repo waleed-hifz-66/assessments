@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29T20:43Z",
+ "version": "2026-12-31T07:52Z",
  "term": "الترم الأول ٢٠٢٦/٢٠٢٧",
  "children": [
   {
@@ -1549,10 +1549,19 @@
       "pages": 60,
       "mb": 10.1
      },
+     "a": {
+      "file": "sec1/french-a.pdf",
+      "pages": 7,
+      "mb": 0.1
+     },
      "weeks": [
       {
        "n": 1,
        "label": "الأسبوع الأول",
+       "a": {
+        "file": "sec1/french/w01-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w01-q.pdf",
         "pages": 4
@@ -1561,6 +1570,10 @@
       {
        "n": 2,
        "label": "الأسبوع الثاني",
+       "a": {
+        "file": "sec1/french/w02-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w02-q.pdf",
         "pages": 4
@@ -1569,6 +1582,10 @@
       {
        "n": 3,
        "label": "الأسبوع الثالث",
+       "a": {
+        "file": "sec1/french/w03-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w03-q.pdf",
         "pages": 4
@@ -1577,6 +1594,10 @@
       {
        "n": 4,
        "label": "الأسبوع الرابع",
+       "a": {
+        "file": "sec1/french/w04-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w04-q.pdf",
         "pages": 4
@@ -1585,6 +1606,10 @@
       {
        "n": 5,
        "label": "الأسبوع الخامس",
+       "a": {
+        "file": "sec1/french/w05-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w05-q.pdf",
         "pages": 4
@@ -1593,6 +1618,10 @@
       {
        "n": 6,
        "label": "الأسبوع السادس",
+       "a": {
+        "file": "sec1/french/w06-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w06-q.pdf",
         "pages": 4
@@ -1601,6 +1630,10 @@
       {
        "n": 7,
        "label": "الأسبوع السابع",
+       "a": {
+        "file": "sec1/french/w07-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w07-q.pdf",
         "pages": 4
@@ -1609,6 +1642,10 @@
       {
        "n": 8,
        "label": "الأسبوع الثامن",
+       "a": {
+        "file": "sec1/french/w08-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w08-q.pdf",
         "pages": 4
@@ -1617,6 +1654,10 @@
       {
        "n": 9,
        "label": "الأسبوع التاسع",
+       "a": {
+        "file": "sec1/french/w09-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w09-q.pdf",
         "pages": 4
@@ -1625,6 +1666,10 @@
       {
        "n": 10,
        "label": "الأسبوع العاشر",
+       "a": {
+        "file": "sec1/french/w10-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w10-q.pdf",
         "pages": 4
@@ -1633,6 +1678,10 @@
       {
        "n": 11,
        "label": "الأسبوع الحادي عشر",
+       "a": {
+        "file": "sec1/french/w11-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w11-q.pdf",
         "pages": 4
@@ -1641,6 +1690,10 @@
       {
        "n": 12,
        "label": "الأسبوع الثاني عشر",
+       "a": {
+        "file": "sec1/french/w12-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w12-q.pdf",
         "pages": 4
@@ -1649,6 +1702,10 @@
       {
        "n": 13,
        "label": "الأسبوع الثالث عشر",
+       "a": {
+        "file": "sec1/french/w13-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w13-q.pdf",
         "pages": 4
@@ -1657,6 +1714,10 @@
       {
        "n": 14,
        "label": "الأسبوع الرابع عشر",
+       "a": {
+        "file": "sec1/french/w14-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w14-q.pdf",
         "pages": 4
@@ -1665,6 +1726,10 @@
       {
        "n": 15,
        "label": "الأسبوع الخامس عشر",
+       "a": {
+        "file": "sec1/french/w15-a.pdf",
+        "pages": 1
+       },
        "q": {
         "file": "sec1/french/w15-q.pdf",
         "pages": 4
