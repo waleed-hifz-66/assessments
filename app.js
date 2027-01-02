@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var BUILD = '2026-12-31 18:36';
+  var BUILD = '2027-01-02 14:45';
   var MANIFEST_URL = './content.json';
   var EMOJI = {
     arabic: '📖', english: '🔤', maths: '➗', science: '🔬',
@@ -279,6 +279,8 @@
       note.className = 'wkn';
       if (!any[k] && !s[k]) {
         note.textContent = name + ' لسه بتنزل — هتظهر هنا لوحدها أول ما تخلص.';
+      } else if (any[k] && !s[k]) {
+        note.textContent = name + ' بتنزل أسبوع بأسبوع — باقي الأسابيع هتظهر هنا أول ما تخلص.';
       } else if (any[k]) {
         note.textContent = name + ' مش متقسمة أسبوع بأسبوع في كل الأسابيع — زرار «' + name + '» فوق بيجيب المادة كاملة.';
       } else {
