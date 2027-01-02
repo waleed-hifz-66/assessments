@@ -1,5 +1,5 @@
 {
- "version": "2026-12-31T16:35Z",
+ "version": "2027-01-02T12:35Z",
  "term": "الترم الأول ٢٠٢٦/٢٠٢٧",
  "children": [
   {
@@ -1355,8 +1355,8 @@
      },
      "a": {
       "file": "sec1/english-a.pdf",
-      "pages": 22,
-      "mb": 0.3
+      "pages": 30,
+      "mb": 0.9
      },
      "weeks": [
       {
