@@ -1,5 +1,5 @@
 {
- "version": "2027-01-02T12:35Z",
+ "version": "2027-01-02T12:50Z",
  "term": "الترم الأول ٢٠٢٦/٢٠٢٧",
  "children": [
   {
@@ -1229,6 +1229,10 @@
        "q": {
         "file": "sec1/arabic/w01-q.pdf",
         "pages": 8
+       },
+       "a": {
+        "file": "sec1/arabic/w01-a.pdf",
+        "pages": 4
        }
       },
       {
